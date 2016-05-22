@@ -12,3 +12,8 @@ Welcome to the gulp-experiment wiki!
 
 - http://blog.der-albert.com/2015/01/08/entwicklungs-workflow-angular-typescript-und-less-mit-gulp/
 - http://chariotsolutions.com/blog/post/typescript-angular2-starter-project-walkthrough-integrating-typescript/
+
+**tsconfig.json**
+- http://www.typescriptlang.org/docs/handbook/tsconfig-json.html
+- http://www.typescriptlang.org/docs/handbook/compiler-options.html
+- https://angular.io/docs/ts/latest/guide/typescript-configuration.html#!#tsconfig
