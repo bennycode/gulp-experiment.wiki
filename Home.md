@@ -7,3 +7,7 @@ Welcome to the gulp-experiment wiki!
 - http://stackoverflow.com/questions/21905875/gulp-run-is-deprecated-how-do-i-compose-tasks
 - http://stackoverflow.com/questions/27161903/how-to-get-task-name-inside-task-in-gulp/27535245
 - https://nodejs.org/api/path.html#path_path_parse_path
+
+## Setups 
+
+- http://blog.der-albert.com/2015/01/08/entwicklungs-workflow-angular-typescript-und-less-mit-gulp/
