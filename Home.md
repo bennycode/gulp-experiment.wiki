@@ -14,6 +14,10 @@ Welcome to the gulp-experiment wiki!
 - http://chariotsolutions.com/blog/post/typescript-angular2-starter-project-walkthrough-integrating-typescript/
 - https://www.typescriptlang.org/docs/handbook/gulp.html
 
+## Techniques
+
+- http://stackoverflow.com/questions/29614917/getting-relative-source-destination-in-gulp-task
+
 **tsconfig.json**
 - http://www.typescriptlang.org/docs/handbook/tsconfig-json.html
 - http://www.typescriptlang.org/docs/handbook/compiler-options.html
