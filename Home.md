@@ -28,3 +28,13 @@ Welcome to the gulp-experiment wiki!
 - http://www.typescriptlang.org/docs/handbook/tsconfig-json.html
 - http://www.typescriptlang.org/docs/handbook/compiler-options.html
 - https://angular.io/docs/ts/latest/guide/typescript-configuration.html#!#tsconfig
+
+## Notes
+
+By default `gulp-load-plugins` will only work with NPM packages that are prefixed with `gulp-`, you can change this behaviour like so:
+
+```javascript
+var plugins = require('gulp-load-plugins')({
+  pattern: '*'
+});
+```
