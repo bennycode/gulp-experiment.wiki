@@ -20,6 +20,7 @@ Welcome to the gulp-experiment wiki!
 ### Advanced
 
 - http://drewbarontini.com/articles/building-a-better-gulpfile/
+- http://engineroom.teamwork.com/10-things-to-know-about-gulp/
 
 ## Techniques
 
