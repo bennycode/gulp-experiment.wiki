@@ -38,3 +38,7 @@ var plugins = require('gulp-load-plugins')({
   pattern: '*'
 });
 ```
+
+## Browsersync
+
+- https://www.browsersync.io/docs/options/
