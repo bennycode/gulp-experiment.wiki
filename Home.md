@@ -25,6 +25,7 @@ Welcome to the gulp-experiment wiki!
 ## Techniques
 
 - http://stackoverflow.com/questions/29614917/getting-relative-source-destination-in-gulp-task
+- http://stackoverflow.com/questions/24600052/run-code-after-gulp-task-done-with-all-files
 
 **tsconfig.json**
 - http://www.typescriptlang.org/docs/handbook/tsconfig-json.html
