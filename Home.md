@@ -15,6 +15,7 @@ Welcome to the gulp-experiment wiki!
 - http://blog.der-albert.com/2015/01/08/entwicklungs-workflow-angular-typescript-und-less-mit-gulp/
 - http://chariotsolutions.com/blog/post/typescript-angular2-starter-project-walkthrough-integrating-typescript/
 - https://www.typescriptlang.org/docs/handbook/gulp.html
+- http://stefanimhoff.de/2014/gulp-tutorial-2-development-server-browsersync-configuration/
 
 ### Advanced
 
