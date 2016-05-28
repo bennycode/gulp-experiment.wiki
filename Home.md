@@ -47,3 +47,6 @@ var plugins = require('gulp-load-plugins')({
 ## Browsersync
 
 - https://www.browsersync.io/docs/options/
+
+## Demo
+- http://onehungrymind.com/build-a-simple-website-with-angular-2/
