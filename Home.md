@@ -1,3 +1,7 @@
+## TODO
+- https://angular.io/docs/ts/latest/guide/typescript-configuration.html
+- http://onehungrymind.com/build-a-simple-website-with-angular-2/
+
 Welcome to the gulp-experiment wiki!
 
 - http://stackoverflow.com/questions/23890806/how-to-run-a-task-only-on-modified-file-with-gulp-watch
