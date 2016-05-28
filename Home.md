@@ -23,6 +23,7 @@ Welcome to the gulp-experiment wiki!
 - http://drewbarontini.com/articles/building-a-better-gulpfile/
 - http://engineroom.teamwork.com/10-things-to-know-about-gulp/
 - http://paulsalaets.com/posts/reusable-pipelines-in-gulp-build
+- https://angular.io/docs/ts/latest/guide/typescript-configuration.html
 
 ## Techniques
 
