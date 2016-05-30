@@ -21,6 +21,7 @@ Welcome to the gulp-experiment wiki!
 - https://www.typescriptlang.org/docs/handbook/gulp.html
 - http://stefanimhoff.de/2014/gulp-tutorial-2-development-server-browsersync-configuration/
 - https://github.com/google/material-design-lite/blob/master/gulpfile.babel.js
+- https://www.typescriptlang.org/docs/handbook/gulp.html
 
 ### Advanced
 
