@@ -22,6 +22,7 @@ Welcome to the gulp-experiment wiki!
 - http://stefanimhoff.de/2014/gulp-tutorial-2-development-server-browsersync-configuration/
 - https://github.com/google/material-design-lite/blob/master/gulpfile.babel.js
 - http://stefanimhoff.de/2014/gulp-tutorial-5-javascripts-browserify/
+- https://www.sitepoint.com/transpiling-es6-modules-to-amd-commonjs-using-babel-gulp/ (**🌟**)
 
 ### Advanced
 
