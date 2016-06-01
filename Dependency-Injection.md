@@ -14,3 +14,6 @@
 - http://nickqizhu.github.io/di.js/
 - http://www.injectjs.com/
 - https://github.com/iammerrick/Squire.js/
+
+## Alternatives
+- http://www.bennadel.com/blog/2319-managed-dependencies-vs-dependency-injection-in-requirejs.htm
