@@ -17,3 +17,6 @@
 
 ## Alternatives
 - http://www.bennadel.com/blog/2319-managed-dependencies-vs-dependency-injection-in-requirejs.htm
+
+## Samples
+- https://karma-runner.github.io/0.8/plus/RequireJS.html
