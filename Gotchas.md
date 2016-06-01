@@ -14,4 +14,6 @@ gulp.task('compile', function() {
 });
 ```
 
+```bash
 gulp compile --type=production
+```
