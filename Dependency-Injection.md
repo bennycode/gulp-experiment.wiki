@@ -13,3 +13,4 @@
 - http://ssnau.github.io/injecting/
 - http://nickqizhu.github.io/di.js/
 - http://www.injectjs.com/
+- https://github.com/iammerrick/Squire.js/
