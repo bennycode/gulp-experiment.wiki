@@ -21,3 +21,4 @@
 
 ## Samples
 - https://karma-runner.github.io/0.8/plus/RequireJS.html
+- https://karma-runner.github.io/0.13/plus/requirejs.html
